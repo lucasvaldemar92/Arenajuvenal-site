@@ -6,8 +6,13 @@ RUN rm -f /etc/nginx/conf.d/default.conf
 # Configuração enxuta para site estático
 COPY deploy/nginx.conf /etc/nginx/conf.d/default.conf
 
-# Conteúdo estático atual (será atualizado para a raiz multipáginas no card #2)
-COPY ArenaJuvenal-front/ /usr/share/nginx/html/
+# Copia explicitamente apenas os arquivos e pastas públicos do portal
+COPY index.html /usr/share/nginx/html/index.html
+COPY pages/ /usr/share/nginx/html/pages/
+COPY css/ /usr/share/nginx/html/css/
+COPY js/ /usr/share/nginx/html/js/
+COPY data/ /usr/share/nginx/html/data/
+COPY assets/ /usr/share/nginx/html/assets/
 
 EXPOSE 80
 
