@@ -1,0 +1,34 @@
+# Exemplo de configuração Caddy para a VPS Ubuntu 24.04 (/etc/caddy/Caddyfile)
+# Escolha APENAS UMA das opções abaixo (Opção A: Docker OU Opção B: Estático direto).
+
+# ==============================================================================
+# OPÇÃO A (Recomendada se padronizar tudo em Docker) — Proxy para 127.0.0.1:3002
+# ==============================================================================
+www.arenajuvenal.com.br {
+    redir https://arenajuvenal.com.br{uri} permanent
+}
+
+arenajuvenal.com.br {
+    encode gzip zstd
+    reverse_proxy 127.0.0.1:3002
+}
+
+# ==============================================================================
+# OPÇÃO B (Consumo quase zero de RAM) — Estático direto pelo Caddy (file_server)
+# Descomente este bloco e comente a Opção A caso prefira servir sem Docker.
+# Nota: após a migração multipáginas no card #2, atualize root para /opt/apps/site
+# ==============================================================================
+# www.arenajuvenal.com.br {
+#     redir https://arenajuvenal.com.br{uri} permanent
+# }
+#
+# arenajuvenal.com.br {
+#     root * /opt/apps/site/ArenaJuvenal-front
+#     encode gzip zstd
+#     header {
+#         X-Content-Type-Options "nosniff"
+#         X-Frame-Options "SAMEORIGIN"
+#         Referrer-Policy "strict-origin-when-cross-origin"
+#     }
+#     file_server
+# }
