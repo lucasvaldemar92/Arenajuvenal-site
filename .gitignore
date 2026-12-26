@@ -1,0 +1,36 @@
+# Vínculo local do Trello (nunca versionar)
+.trello-board
+
+# Variáveis de ambiente e segredos
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+credentials.json
+
+# Documentos e arquivos privados de clientes
+*.pdf
+*.doc
+*.docx
+*.xls
+*.xlsx
+*.csv
+*.tsv
+WhatsApp Image*
+
+# Dependências e builds
+node_modules/
+dist/
+
+# Bancos locais, dumps e backups
+*.db
+*.sqlite
+*.sql
+backup*/
+last version/
+
+# Arquivos de sistema / editores
+.DS_Store
+Thumbs.db

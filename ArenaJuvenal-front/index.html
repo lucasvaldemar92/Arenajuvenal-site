@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Arena Juvenal - Seu Espaço de Esportes e Lazer</title>
+    <!-- Modern Font: Outfit -->
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <!-- FontAwesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+
+    <!-- Transparent, Sticky Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#" class="logo">
+                <i class="fa-solid fa-futbol"></i> ARENA <span>JUVENAL</span>
+            </a>
+            <div class="nav-links">
+                <a href="#agendamentos" class="nav-link">Agendamentos</a>
+                <a href="#cardapio" class="nav-link">Cardápio</a>
+                <a href="#promocoes" class="nav-link">Promoções</a>
+            </div>
+            <a href="#agendamentos" class="btn btn-primary btn-nav">Agendar Agora</a>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="hero" id="home">
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <h1 class="hero-title">O JOGO <span>NUNCA PARA</span></h1>
+            <p class="hero-subtitle">A melhor estrutura para o seu futebol e a resenha perfeita pós-jogo em um só lugar.
+            </p>
+            <div class="hero-buttons">
+                <a href="#agendamentos" class="btn btn-primary btn-large">Garantir Meu Horário</a>
+                <a href="#cardapio" class="btn btn-secondary btn-large">Ver Cardápio</a>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <i class="fa-solid fa-chevron-down"></i>
+        </div>
+    </header>
+
+    <!-- Promoções Section -->
+    <section class="section container fade-in-section" id="promocoes">
+        <div class="section-header">
+            <h2 class="section-title">Promoções em <span>Destaque</span></h2>
+            <p class="section-desc">Aproveite as melhores ofertas da Arena Juvenal para você e seu time!</p>
+        </div>
+
+        <div class="grid grid-3">
+            <!-- Promo Card 1 -->
+            <div class="card promo-card">
+                <div class="card-icon"><i class="fa-solid fa-beer-mug-empty"></i></div>
+                <h3>Terça do Chopp</h3>
+                <p>Alugue qualquer quadra na terça-feira e ganhe a primeira torre de chopp por nossa conta!</p>
+            </div>
+            <!-- Promo Card 2 -->
+            <div class="card promo-card">
+                <div class="card-icon"><i class="fa-solid fa-cake-candles"></i></div>
+                <h3>Mês de Aniversário</h3>
+                <p>Aniversariante do mês tem 20% de desconto no aluguel da quadra e nos petiscos no bar.</p>
+            </div>
+            <!-- Promo Card 3 -->
+            <div class="card promo-card">
+                <div class="card-icon"><i class="fa-solid fa-users"></i></div>
+                <h3>Fidelidade Juvenal</h3>
+                <p>Feche um pacote mensal para o seu time e ganhe horários fixos e desconto no consumo.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Agendamentos Section -->
+    <section class="section dark-section fade-in-section" id="agendamentos">
+        <div class="container">
+            <div class="split-layout">
+                <div class="split-content">
+                    <h2 class="section-title">Quadras <span>Padrão FIFA</span></h2>
+                    <p class="section-desc">Nossas quadras contam com gramado sintético de última geração, iluminação de
+                        LED e vestiários completos. Agende seu horário com facilidade.</p>
+
+                    <ul class="features-list">
+                        <li><i class="fa-solid fa-check"></i> Iluminação de LED 100%</li>
+                        <li><i class="fa-solid fa-check"></i> Gramado anti-impacto (Society e Futsal)</li>
+                        <li><i class="fa-solid fa-check"></i> Vestiários climatizados</li>
+                        <li><i class="fa-solid fa-check"></i> Bolas e coletes inclusos</li>
+                    </ul>
+
+                    <div class="booking-widget">
+                        <h3>Reserve seu Horário</h3>
+                        <form id="bookingForm" class="booking-form">
+                            <div class="form-group">
+                                <label>Data</label>
+                                <input type="date" required>
+                            </div>
+                            <div class="form-group">
+                                <label>Horário</label>
+                                <select required>
+                                    <option value="" disabled selected>Selecione um horário</option>
+                                    <option>18:00 - 19:00</option>
+                                    <option>19:00 - 20:00</option>
+                                    <option>20:00 - 21:00</option>
+                                    <option>21:00 - 22:00</option>
+                                    <option>22:00 - 23:00</option>
+                                </select>
+                            </div>
+                            <button type="submit" class="btn btn-primary btn-block">Confirmar Disponibilidade</button>
+                        </form>
+                    </div>
+                </div>
+                <!-- Interactive Field Graphic -->
+                <div class="split-image field-graphic">
+                    <div class="field-lines">
+                        <div class="center-circle"></div>
+                        <div class="center-line"></div>
+                        <div class="penalty-area top"></div>
+                        <div class="penalty-area bottom"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Cardápio Section -->
+    <section class="section container fade-in-section" id="cardapio">
+        <div class="section-header text-center">
+            <h2 class="section-title">A <span>Resenha</span> é Aqui</h2>
+            <p class="section-desc">Nosso bar possui as melhores opções para a sua confraternização pós-jogo.</p>
+        </div>
+
+        <div class="iframe-container" style="width: 100%; height: 800px; border-radius: 12px; overflow: hidden; box-shadow: 0 4px 15px rgba(0,0,0,0.1); margin-top: 2rem;">
+            <iframe src="https://arenajuvenal.menudino.com/" width="100%" height="100%" style="border: none;" title="Cardápio Arena Juvenal"></iframe>
+        </div>
+
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container footer-content">
+            <div class="footer-brand">
+                <h2><i class="fa-solid fa-futbol"></i> ARENA <span>JUVENAL</span></h2>
+                <p>A sua casa do futebol amador.</p>
+            </div>
+            <div class="footer-contact">
+                <p><i class="fa-solid fa-location-dot"></i> Av. dos Campeões, 1000 - Centro</p>
+                <p><i class="fa-brands fa-whatsapp"></i> (11) 99999-9999</p>
+            </div>
+            <div class="footer-social">
+                <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+                <a href="#"><i class="fa-brands fa-tiktok"></i></a>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Arena Juvenal. Todos os direitos reservados.</p>
+        </div>
+    </footer>
+
+    <!-- Floating WhatsApp Button -->
+    <a href="https://wa.me/5511999999999" class="whatsapp-float" target="_blank" title="Fale conosco no WhatsApp">
+        <i class="fa-brands fa-whatsapp"></i>
+    </a>
+
+    <!-- Mock Modal for booking success -->
+    <div id="successModal" class="modal">
+        <div class="modal-content">
+            <span class="close-modal">&times;</span>
+            <div class="modal-icon"><i class="fa-solid fa-circle-check"></i></div>
+            <h2>Disponibilidade Confirmada!</h2>
+            <p>Seu horário está disponível. Em instantes, você será redirecionado para o WhatsApp para confirmar o
+                pagamento.</p>
+            <button class="btn btn-primary modal-btn">Prosseguir</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
