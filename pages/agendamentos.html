@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Agendamentos — Arena Juvenal</title>
+    <meta name="description" content="Reserve sua quadra society ou futsal na Arena Juvenal. Escolha a data, o horário e envie sua solicitação direto pelo WhatsApp.">
+    <link rel="canonical" href="https://arenajuvenal.com.br/pages/agendamentos.html">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Agendamentos — Arena Juvenal">
+    <meta property="og:description" content="Quadras padrão FIFA com iluminação de LED e vestiários climatizados. Garanta seu horário.">
+    <meta property="og:url" content="https://arenajuvenal.com.br/pages/agendamentos.html">
+    <meta property="og:locale" content="pt_BR">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="../css/styles.css">
+</head>
+
+<body data-base-path="../" data-page="agendamentos">
+    <div id="site-header">
+        <noscript>
+            <div class="noscript-banner">
+                Navegação:
+                <a href="../index.html">Início</a> |
+                <a href="./agendamentos.html">Agendamentos</a> |
+                <a href="./cardapio.html">Cardápio</a> |
+                <a href="./eventos.html">Eventos</a> |
+                <a href="./parceiros.html">Parceiros</a>
+            </div>
+        </noscript>
+    </div>
+
+    <main>
+        <header class="page-header">
+            <div class="container">
+                <span class="eyebrow">
+                    <i class="fa-regular fa-calendar-check" aria-hidden="true"></i>
+                    Reservas de Quadras
+                </span>
+                <h1 class="page-header-title">Agende Seu <span class="accent">Horário</span></h1>
+                <p class="page-header-desc">
+                    Escolha o tipo de quadra, a data e o melhor horário para a sua partida. Enviamos sua solicitação pronta para confirmação rápida no WhatsApp.
+                </p>
+            </div>
+        </header>
+
+        <section class="section fade-in-section" aria-labelledby="quadras-title">
+            <div class="container">
+                <div class="split-layout">
+                    <div class="split-content">
+                        <h2 class="section-title" id="quadras-title">Quadras <span class="accent">Padrão FIFA</span></h2>
+                        <p class="section-desc">
+                            Nossas quadras contam com gramado sintético de última geração, iluminação de LED e vestiários completos para você jogar com conforto e segurança.
+                        </p>
+
+                        <ul class="features-list">
+                            <li><i class="fa-solid fa-check" aria-hidden="true"></i> Iluminação de LED 100%</li>
+                            <li><i class="fa-solid fa-check" aria-hidden="true"></i> Gramado anti-impacto (Society e Futsal)</li>
+                            <li><i class="fa-solid fa-check" aria-hidden="true"></i> Vestiários climatizados</li>
+                            <li><i class="fa-solid fa-check" aria-hidden="true"></i> Bolas e coletes inclusos</li>
+                        </ul>
+
+                        <div class="booking-widget">
+                            <h3>Solicitar Reserva pelo WhatsApp</h3>
+                            <form id="bookingForm" class="booking-form" novalidate>
+                                <div class="form-grid">
+                                    <div class="form-group">
+                                        <label for="bookingName">Seu Nome / Time</label>
+                                        <input type="text" id="bookingName" name="nome" placeholder="Ex.: Lucas / Time dos Amigos" required>
+                                    </div>
+                                    <div class="form-group">
+                                        <label for="bookingCourt">Quadra</label>
+                                        <select id="bookingCourt" name="quadra" required>
+                                            <option value="" disabled selected>Selecione a quadra</option>
+                                            <option value="Society 1 (7x7)">Society 1 (7x7)</option>
+                                            <option value="Society 2 (7x7)">Society 2 (7x7)</option>
+                                            <option value="Futsal Coberta">Futsal Coberta</option>
+                                        </select>
+                                    </div>
+                                </div>
+
+                                <div class="form-grid">
+                                    <div class="form-group">
+                                        <label for="bookingDate">Data</label>
+                                        <input type="date" id="bookingDate" name="data" required>
+                                    </div>
+                                    <div class="form-group">
+                                        <label for="bookingTime">Horário</label>
+                                        <select id="bookingTime" name="horario" required>
+                                            <option value="" disabled selected>Selecione um horário</option>
+                                            <option value="18:00 - 19:00">18:00 - 19:00</option>
+                                            <option value="19:00 - 20:00">19:00 - 20:00</option>
+                                            <option value="20:00 - 21:00">20:00 - 21:00</option>
+                                            <option value="21:00 - 22:00">21:00 - 22:00</option>
+                                            <option value="22:00 - 23:00">22:00 - 23:00</option>
+                                        </select>
+                                    </div>
+                                </div>
+
+                                <div class="form-group">
+                                    <label for="bookingNotes">Observações (opcional)</label>
+                                    <textarea id="bookingNotes" name="observacoes" rows="2" placeholder="Ex.: Reserva semanal, aniversário ou uso de churrasqueira"></textarea>
+                                </div>
+
+                                <button type="submit" class="btn btn-primary btn-block">
+                                    <i class="fa-brands fa-whatsapp" aria-hidden="true"></i>
+                                    Confirmar Disponibilidade
+                                </button>
+
+                                <div id="bookingFeedback" class="booking-feedback" role="status" aria-live="polite"></div>
+                            </form>
+                        </div>
+                    </div>
+
+                    <aside>
+                        <div class="field-graphic" aria-hidden="true">
+                            <div class="field-lines">
+                                <div class="center-circle"></div>
+                                <div class="center-line"></div>
+                                <div class="penalty-area top"></div>
+                                <div class="penalty-area bottom"></div>
+                            </div>
+                        </div>
+
+                        <div class="card rules-card">
+                            <h3>Regras de Reserva</h3>
+                            <ul class="features-list">
+                                <li><i class="fa-solid fa-clock" aria-hidden="true"></i> Chegue com 15 minutos de antecedência.</li>
+                                <li><i class="fa-solid fa-shoe-prints" aria-hidden="true"></i> Proibido chuteira com trava de alumínio.</li>
+                                <li><i class="fa-solid fa-rotate-left" aria-hidden="true"></i> Cancelamentos com até 24h de antecedência.</li>
+                            </ul>
+                        </div>
+                    </aside>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <div id="site-footer"></div>
+
+    <script src="../js/config.js"></script>
+    <script src="../js/layout.js"></script>
+    <script src="../js/main.js"></script>
+    <script src="../js/agendamentos.js"></script>
+</body>
+
+</html>
