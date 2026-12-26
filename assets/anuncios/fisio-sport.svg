@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 140" width="320" height="140" role="img" aria-label="Clínica FisioSport">
+  <defs>
+    <linearGradient id="bg3" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0d2224"/>
+      <stop offset="100%" stop-color="#14181f"/>
+    </linearGradient>
+  </defs>
+  <rect width="320" height="140" rx="12" fill="url(#bg3)"/>
+  <rect x="0" y="0" width="6" height="140" fill="#00FF66"/>
+  <circle cx="270" cy="40" r="40" fill="#00FF66" opacity="0.1"/>
+  <text x="24" y="42" fill="#00FF66" font-family="sans-serif" font-size="12" font-weight="700" letter-spacing="2">SAÚDE &amp; FISIO</text>
+  <text x="24" y="76" fill="#f0f2f5" font-family="sans-serif" font-size="22" font-weight="800">FISIOSPORT</text>
+  <text x="24" y="104" fill="#a0aab2" font-family="sans-serif" font-size="13">Recuperação e prevenção de lesões</text>
+</svg>
