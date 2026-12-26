@@ -16,15 +16,21 @@ arenajuvenal.com.br {
 # ==============================================================================
 # OPÇÃO B (Consumo quase zero de RAM) — Estático direto pelo Caddy (file_server)
 # Descomente este bloco e comente a Opção A caso prefira servir sem Docker.
-# Nota: após a migração multipáginas no card #2, atualize root para /opt/apps/site
 # ==============================================================================
 # www.arenajuvenal.com.br {
 #     redir https://arenajuvenal.com.br{uri} permanent
 # }
 #
 # arenajuvenal.com.br {
-#     root * /opt/apps/site/ArenaJuvenal-front
+#     root * /opt/apps/site
 #     encode gzip zstd
+#
+#     # Bloqueio explícito de diretórios e arquivos internos do repositório
+#     @internal {
+#         path /.git* /.agents* /.env* /.trello-board /.gitignore /.dockerignore /docs/* /deploy/* /Dockerfile /docker-compose.yml /*.md
+#     }
+#     respond @internal 404
+#
 #     header {
 #         X-Content-Type-Options "nosniff"
 #         X-Frame-Options "SAMEORIGIN"
