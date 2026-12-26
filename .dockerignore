@@ -1,0 +1,13 @@
+.git
+.gitignore
+.trello-board
+.env
+.env.*
+.agents/
+docs/
+deploy/Caddyfile.example
+*.md
+node_modules/
+ArenaJuvenal-front/node_modules/
+ArenaJuvenal-front/package*.json
+ArenaJuvenal-front/*.ts
