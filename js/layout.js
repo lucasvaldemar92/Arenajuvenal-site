@@ -152,6 +152,7 @@
             .join('');
 
         footerContainer.innerHTML = `
+            <section id="site-sponsors-strip" class="sponsors-strip" aria-label="Patrocinadores oficiais" hidden></section>
             <footer class="site-footer">
                 <div class="container footer-content">
                     <div class="footer-brand">

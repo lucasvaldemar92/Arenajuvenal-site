@@ -5,7 +5,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Parceiros &amp; Anuncie Aqui — Arena Juvenal</title>
-    <meta name="description" content="Conheça os patrocinadores da Arena Juvenal e divulgue sua marca no nosso portal e nas quadras.">
+    <meta name="description" content="Conheça os patrocinadores ativos da Arena Juvenal e divulgue sua marca no nosso portal e nas quadras.">
     <link rel="canonical" href="https://arenajuvenal.com.br/pages/parceiros.html">
     <meta property="og:type" content="website">
     <meta property="og:title" content="Parceiros &amp; Anuncie Aqui — Arena Juvenal">
@@ -43,15 +43,30 @@
                 </span>
                 <h1 class="page-header-title">Parceiros &amp; <span class="accent">Anuncie Aqui</span></h1>
                 <p class="page-header-desc">
-                    Conecte sua marca ao público que frequenta a Arena Juvenal toda semana — tanto no nosso portal digital quanto nos campeonatos presenciais.
+                    Conheça as marcas que apoiam o esporte na Arena Juvenal e veja como destacar o seu negócio no nosso portal e nos campeonatos.
                 </p>
             </div>
         </header>
 
-        <section class="section fade-in-section" aria-labelledby="formatos-midia-title">
+        <!-- Vitrine Dinâmica de Parceiros Ativos -->
+        <section class="section fade-in-section" aria-labelledby="parceiros-ativos-title">
             <div class="container">
                 <div class="section-header">
-                    <h2 class="section-title" id="formatos-midia-title">Formatos de <span class="accent">Divulgação</span></h2>
+                    <h2 class="section-title" id="parceiros-ativos-title">Parceiros <span class="accent">Ativos</span></h2>
+                    <p class="section-desc">Empresas e serviços recomendados para os atletas e visitantes da Arena Juvenal.</p>
+                </div>
+
+                <div id="partners-showcase" class="partners-grid" aria-live="polite">
+                    <p class="section-desc">Carregando parceiros ativos...</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Seção Comercial: Anuncie na Arena -->
+        <section class="section dark-section fade-in-section" id="anuncie-na-arena" aria-labelledby="formatos-midia-title">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title" id="formatos-midia-title">Anuncie na <span class="accent">Arena</span></h2>
                     <p class="section-desc">Espaços pensados para gerar visibilidade real para comércios e marcas parceiras da região.</p>
                 </div>
 
@@ -59,33 +74,44 @@
                     <article class="card promo-card">
                         <div class="card-icon"><i class="fa-solid fa-rectangle-ad" aria-hidden="true"></i></div>
                         <h3>Banners no Portal</h3>
-                        <p>Presença em destaque na barra lateral (desktop) e em carrossel responsivo (mobile) com link direto para seu WhatsApp ou Instagram.</p>
+                        <p>Presença rotativa na barra lateral (desktop) e em carrossel horizontal (mobile) com link direto para seu WhatsApp ou Instagram.</p>
+                        <a href="#" data-commercial-format="Banners no Portal" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-sm">
+                            Consultar Formato
+                        </a>
                     </article>
 
                     <article class="card promo-card">
                         <div class="card-icon"><i class="fa-solid fa-bullhorn" aria-hidden="true"></i></div>
                         <h3>Patrocínio de Eventos</h3>
                         <p>Exposição da sua marca nos campeonatos, copas e registros fotográficos publicados nas redes da arena.</p>
+                        <a href="#" data-commercial-format="Patrocínio de Eventos" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-sm">
+                            Consultar Formato
+                        </a>
                     </article>
 
                     <article class="card promo-card">
                         <div class="card-icon"><i class="fa-solid fa-star" aria-hidden="true"></i></div>
                         <h3>Parceiro Oficial</h3>
-                        <p>Pacote recorrente combinando presença digital no site, rodapé institucional e ativações na arena.</p>
+                        <p>Pacote recorrente combinando presença digital na barra lateral, faixa do rodapé institucional e ativações na arena.</p>
+                        <a href="#" data-commercial-format="Parceiro Oficial" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-sm">
+                            Consultar Formato
+                        </a>
                     </article>
                 </div>
-            </div>
-        </section>
 
-        <section class="section dark-section fade-in-section">
-            <div class="container">
-                <div class="cta-banner">
+                <div class="cta-banner" style="margin-top: 2.5rem;">
                     <div>
                         <h2 class="section-title">Sua Marca na <span class="accent">Arena Juvenal</span></h2>
-                        <p class="section-desc">Entre em contato pelo WhatsApp para receber as opções de espaço publicitário disponíveis.</p>
+                        <p class="section-desc">Fale direto com nosso comercial no WhatsApp para receber o mídia kit e garantir seu espaço.</p>
                     </div>
-                    <a href="./agendamentos.html" class="btn btn-primary btn-large">
-                        <i class="fa-solid fa-envelope-open-text" aria-hidden="true"></i>
+                    <a
+                        id="commercialCtaBtn"
+                        href="https://wa.me/5500900000000"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        class="btn btn-primary btn-large"
+                    >
+                        <i class="fa-brands fa-whatsapp" aria-hidden="true"></i>
                         Falar com Comercial
                     </a>
                 </div>
@@ -97,6 +123,7 @@
 
     <script src="../js/config.js"></script>
     <script src="../js/layout.js"></script>
+    <script src="../js/ads.js"></script>
     <script src="../js/main.js"></script>
 </body>
 

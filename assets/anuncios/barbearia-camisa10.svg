@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 140" width="320" height="140" role="img" aria-label="Barbearia Camisa 10">
+  <defs>
+    <linearGradient id="bg2" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#1c1f2b"/>
+      <stop offset="100%" stop-color="#10141b"/>
+    </linearGradient>
+  </defs>
+  <rect width="320" height="140" rx="12" fill="url(#bg2)"/>
+  <rect x="0" y="0" width="6" height="140" fill="#00FF66"/>
+  <circle cx="275" cy="108" r="42" fill="#00FF66" opacity="0.09"/>
+  <text x="24" y="42" fill="#00FF66" font-family="sans-serif" font-size="12" font-weight="700" letter-spacing="2">BARBEARIA</text>
+  <text x="24" y="76" fill="#f0f2f5" font-family="sans-serif" font-size="22" font-weight="800">CAMISA 10</text>
+  <text x="24" y="104" fill="#a0aab2" font-family="sans-serif" font-size="13">Corte e barba no estilo de craque</text>
+</svg>
