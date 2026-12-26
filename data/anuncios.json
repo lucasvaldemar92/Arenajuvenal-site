@@ -1,0 +1,57 @@
+[
+  {
+    "id": "chuteira-pro",
+    "title": "Chuteira Pro Sports",
+    "description": "Chuteiras society, meiões e uniformes completos com 10% OFF para atletas da Arena.",
+    "category": "Esportes",
+    "image": "assets/anuncios/chuteira-pro.svg",
+    "link": "https://example.com/chuteira-pro-sports",
+    "priority": 1,
+    "validUntil": "2028-12-31",
+    "slots": ["sidebar", "footer", "partners"]
+  },
+  {
+    "id": "barbearia-camisa10",
+    "title": "Barbearia Camisa 10",
+    "description": "Corte e barba com estilo antes do jogo. Agende seu horário com desconto de parceiro.",
+    "category": "Barbearia",
+    "image": "assets/anuncios/barbearia-camisa10.svg",
+    "link": "https://example.com/barbearia-camisa10",
+    "priority": 2,
+    "validUntil": "2028-12-31",
+    "slots": ["sidebar", "footer", "partners"]
+  },
+  {
+    "id": "fisio-sport",
+    "title": "Clínica FisioSport",
+    "description": "Recuperação muscular, prevenção de lesões e liberação miofascial para atletas amadores.",
+    "category": "Saúde",
+    "image": "assets/anuncios/fisio-sport.svg",
+    "link": "https://example.com/clinica-fisiosport",
+    "priority": 3,
+    "validUntil": "2028-12-31",
+    "slots": ["sidebar", "footer", "partners"]
+  },
+  {
+    "id": "emporio-resenha",
+    "title": "Empório da Resenha",
+    "description": "Carnes nobres, carvão e kits churrasco sob encomenda para sua confraternização.",
+    "category": "Gastronomia",
+    "image": "assets/anuncios/emporio-resenha.svg",
+    "link": "https://example.com/emporio-da-resenha",
+    "priority": 4,
+    "validUntil": "2028-12-31",
+    "slots": ["sidebar", "footer", "partners"]
+  },
+  {
+    "id": "campanha-expirada-teste",
+    "title": "Campanha Antiga (Vencida)",
+    "description": "Anúncio de controle com data expirada para validação automática do filtro de vigência.",
+    "category": "Teste",
+    "image": "assets/anuncios/campanha-expirada.svg",
+    "link": "https://example.com/campanha-expirada",
+    "priority": 1,
+    "validUntil": "2024-01-01",
+    "slots": ["sidebar", "footer", "partners"]
+  }
+]
