@@ -1,0 +1,62 @@
+{
+  "autoplayMs": 5500,
+  "slides": [
+    {
+      "id": "terca-do-chopp",
+      "badge": "Promoção da Semana",
+      "title": "Terça do Chopp na Arena",
+      "subtitle": "Alugue sua quadra às terças-feiras e ganhe a primeira torre de chopp por nossa conta para a resenha pós-jogo.",
+      "ctaText": "Garantir Meu Horário",
+      "ctaLink": "./pages/agendamentos.html",
+      "imageDesktop": "assets/banners/banner-promo-desktop.svg",
+      "imageMobile": "assets/banners/banner-promo-mobile.svg",
+      "imageAlt": "Banner promocional Terça do Chopp na Arena Juvenal",
+      "priority": 1,
+      "validFrom": "2026-01-01",
+      "validUntil": "2028-12-31"
+    },
+    {
+      "id": "agende-sua-quadra",
+      "badge": "Quadras Padrão FIFA",
+      "title": "Society & Futsal Com Iluminação LED",
+      "subtitle": "Gramado anti-impacto, vestiários climatizados, bolas e coletes inclusos. Reserve em segundos pelo WhatsApp.",
+      "ctaText": "Ver Horários Disponíveis",
+      "ctaLink": "./pages/agendamentos.html",
+      "imageDesktop": "assets/banners/banner-agendamento-desktop.svg",
+      "imageMobile": "assets/banners/banner-agendamento-mobile.svg",
+      "imageAlt": "Banner de agendamento de quadras na Arena Juvenal",
+      "priority": 2,
+      "validFrom": "2026-01-01",
+      "validUntil": "2028-12-31"
+    },
+    {
+      "id": "cardapio-e-eventos",
+      "badge": "Gastronomia & Eventos",
+      "title": "Cardápio Completo & Copas Amadoras",
+      "subtitle": "Porções, combos do time, bebidas geladas e estrutura completa para campeonatos e confraternizações.",
+      "ctaText": "Baixar Cardápio (PDF)",
+      "ctaLink": "./assets/cardapio-arena-juvenal.pdf",
+      "download": "Cardapio-Arena-Juvenal.pdf",
+      "imageDesktop": "assets/banners/banner-eventos-desktop.svg",
+      "imageMobile": "assets/banners/banner-eventos-mobile.svg",
+      "imageAlt": "Banner de gastronomia e eventos na Arena Juvenal",
+      "priority": 3,
+      "validFrom": "2026-01-01",
+      "validUntil": "2028-12-31"
+    },
+    {
+      "id": "campanha-fora-vigencia",
+      "badge": "Campanha Antiga",
+      "title": "Torneio Encerrado (Controle)",
+      "subtitle": "Slide fora da vigência mantido para validar filtragem automática de validUntil.",
+      "ctaText": "Ver Eventos",
+      "ctaLink": "./pages/eventos.html",
+      "imageDesktop": "assets/banners/banner-expirado.svg",
+      "imageMobile": "assets/banners/banner-expirado.svg",
+      "imageAlt": "Banner expirado de controle",
+      "priority": 1,
+      "validFrom": "2024-01-01",
+      "validUntil": "2024-12-31"
+    }
+  ]
+}
