@@ -68,7 +68,7 @@
             <nav class="navbar" id="navbar" aria-label="Navegação principal">
                 <div class="nav-container">
                     <a href="${basePath}index.html" class="logo" aria-label="Arena Juvenal — Página inicial">
-                        <i class="fa-solid fa-futbol" aria-hidden="true"></i>
+                        <img src="${basePath}assets/logo-arena.png" alt="Logo Arena Juvenal" class="brand-logo" width="40" height="40">
                         <span>ARENA <strong class="accent">JUVENAL</strong></span>
                     </a>
 
@@ -157,7 +157,7 @@
                 <div class="container footer-content">
                     <div class="footer-brand">
                         <h2>
-                            <i class="fa-solid fa-futbol" aria-hidden="true"></i>
+                            <img src="${basePath}assets/logo-arena.png" alt="Logo Arena Juvenal" class="brand-logo brand-logo-sm" width="34" height="34">
                             ARENA <span class="accent">JUVENAL</span>
                         </h2>
                         <p>Seu espaço completo para futebol, eventos e resenha pós-jogo.</p>
@@ -187,13 +187,12 @@
                             </a>
                         </div>
                         <a
-                            href="${config.cardapioUrl}"
+                            href="${basePath}assets/cardapio-arena-juvenal.pdf"
+                            download="Cardapio-Arena-Juvenal.pdf"
                             class="btn btn-secondary btn-sm footer-cta"
-                            target="_blank"
-                            rel="noopener noreferrer"
                         >
-                            <i class="fa-solid fa-utensils" aria-hidden="true"></i>
-                            Abrir Cardápio Digital
+                            <i class="fa-solid fa-file-arrow-down" aria-hidden="true"></i>
+                            Baixar Cardápio (PDF)
                         </a>
                     </div>
                 </div>
