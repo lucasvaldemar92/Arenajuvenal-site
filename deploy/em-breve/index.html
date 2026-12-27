@@ -5,21 +5,23 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Arena Juvenal — Novo Portal em Breve</title>
-    <meta name="description" content="O novo portal oficial da Arena Juvenal está em construção. Enquanto isso, acesse nosso cardápio digital.">
+    <meta name="description" content="O novo portal oficial da Arena Juvenal está em construção. Enquanto isso, baixe nosso cardápio oficial em PDF.">
     <link rel="canonical" href="https://arenajuvenal.com.br/">
+    <link rel="icon" type="image/png" href="./logo-arena.png">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;600;800&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
     <style>
         :root {
-            --primary: #00FF66;
-            --primary-dark: #00cc52;
-            --bg-dark: #0b0d11;
-            --bg-card: #14181f;
-            --text-main: #f0f2f5;
-            --text-muted: #a0aab2;
-            --border: rgba(255, 255, 255, 0.1);
+            --primary: #2589ff;
+            --primary-light: #4ea3ff;
+            --primary-dark: #146ce0;
+            --bg-dark: #061326;
+            --bg-card: #0c213f;
+            --text-main: #f0f5fc;
+            --text-muted: #9eb3cc;
+            --border: rgba(78, 163, 255, 0.22);
         }
 
         * {
@@ -31,8 +33,8 @@
         body {
             font-family: 'Outfit', sans-serif;
             background:
-                radial-gradient(circle at top right, rgba(0, 255, 102, 0.14), transparent 45%),
-                radial-gradient(circle at bottom left, rgba(0, 255, 102, 0.08), transparent 45%),
+                radial-gradient(circle at top right, rgba(37, 137, 255, 0.2), transparent 45%),
+                radial-gradient(circle at bottom left, rgba(37, 137, 255, 0.12), transparent 45%),
                 var(--bg-dark);
             color: var(--text-main);
             min-height: 100vh;
@@ -47,21 +49,29 @@
         .brand {
             display: inline-flex;
             align-items: center;
-            gap: 0.6rem;
-            font-size: 1.4rem;
+            gap: 0.75rem;
+            font-size: 1.45rem;
             font-weight: 800;
             letter-spacing: 1px;
         }
 
-        .brand i,
+        .brand-logo {
+            width: 46px;
+            height: 46px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 2px solid rgba(78, 163, 255, 0.45);
+            box-shadow: 0 4px 14px rgba(0, 0, 0, 0.35);
+        }
+
         .accent {
-            color: var(--primary);
+            color: var(--primary-light);
         }
 
         .card {
             width: 100%;
             max-width: 620px;
-            background: rgba(20, 24, 31, 0.92);
+            background: rgba(12, 33, 63, 0.92);
             border: 1px solid var(--border);
             border-radius: 16px;
             padding: 2.75rem 2rem;
@@ -78,9 +88,9 @@
             font-weight: 600;
             text-transform: uppercase;
             letter-spacing: 1.4px;
-            color: var(--primary);
-            background: rgba(0, 255, 102, 0.09);
-            border: 1px solid rgba(0, 255, 102, 0.28);
+            color: var(--primary-light);
+            background: rgba(37, 137, 255, 0.14);
+            border: 1px solid rgba(78, 163, 255, 0.35);
             margin-bottom: 1.5rem;
         }
 
@@ -124,8 +134,8 @@
 
         .btn-primary {
             background: var(--primary);
-            color: #06100a;
-            box-shadow: 0 4px 16px rgba(0, 255, 102, 0.28);
+            color: #ffffff;
+            box-shadow: 0 4px 16px rgba(37, 137, 255, 0.35);
         }
 
         .btn-primary:hover {
@@ -146,7 +156,7 @@
         .restricted {
             color: var(--text-muted);
             text-decoration: none;
-            opacity: 0.72;
+            opacity: 0.78;
             display: inline-flex;
             align-items: center;
             gap: 0.4rem;
@@ -154,7 +164,7 @@
         }
 
         .restricted:hover {
-            color: var(--primary);
+            color: var(--primary-light);
             opacity: 1;
         }
     </style>
@@ -162,7 +172,7 @@
 
 <body>
     <header class="brand" aria-label="Arena Juvenal">
-        <i class="fa-solid fa-futbol" aria-hidden="true"></i>
+        <img src="./logo-arena.png" alt="Logo Arena Juvenal" class="brand-logo" width="46" height="46">
         <span>ARENA <span class="accent">JUVENAL</span></span>
     </header>
 
@@ -174,17 +184,16 @@
         <h1>Novo Portal <span class="accent">Em Breve</span></h1>
         <p>
             Estamos preparando o novo site oficial da Arena Juvenal com agendamentos online, galeria de eventos e novidades para o seu time.
-            Enquanto isso, nosso cardápio digital já está no ar!
+            Enquanto isso, baixe nosso cardápio completo em PDF!
         </p>
         <div class="actions">
             <a
-                href="https://cardapio.arenajuvenal.com.br"
+                href="./cardapio-arena-juvenal.pdf"
+                download="Cardapio-Arena-Juvenal.pdf"
                 class="btn btn-primary"
-                target="_blank"
-                rel="noopener noreferrer"
             >
-                <i class="fa-solid fa-utensils" aria-hidden="true"></i>
-                Acessar Cardápio Digital
+                <i class="fa-solid fa-file-arrow-down" aria-hidden="true"></i>
+                Baixar Cardápio Digital (PDF)
             </a>
         </div>
     </main>
