@@ -160,7 +160,7 @@
                             <img src="${basePath}assets/logo-arena.png" alt="Logo Arena Juvenal" class="brand-logo brand-logo-sm" width="34" height="34">
                             ARENA <span class="accent">JUVENAL</span>
                         </h2>
-                        <p>Seu espaço completo para futebol, eventos e resenha pós-jogo.</p>
+                        <p>Gastronomia &amp; Esportes — Restaurante completo e quadras de areia.</p>
                         <ul class="footer-links" aria-label="Links rápidos">
                             ${footerNavHtml}
                         </ul>
