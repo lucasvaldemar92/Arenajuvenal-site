@@ -1,0 +1,75 @@
+{
+  "welcomeMessage": "Olá! Sou o assistente da Arena Juvenal — Gastronomia & Esportes. Escolha um tópico abaixo ou digite sua dúvida:",
+  "fallbackMessage": "Não encontrei uma resposta exata para essa dúvida, mas nossa equipe responde rapidinho no WhatsApp!",
+  "items": [
+    {
+      "id": "horarios",
+      "label": "Horários",
+      "quickAction": true,
+      "keywords": ["horario", "horarios", "funcionamento", "abre", "fecha", "aberto", "hora", "horas", "domingo", "sabado"],
+      "answer": "Funcionamos de Segunda a Domingo, das 08h às 23h, com restaurante completo e quadras de areia iluminadas para Beach Tennis, Futevôlei e Vôlei de Praia.",
+      "cta": {
+        "label": "Ver Agendamentos",
+        "href": "pages/agendamentos.html",
+        "external": false
+      }
+    },
+    {
+      "id": "valores-quadras",
+      "label": "Valores / Quadras",
+      "quickAction": true,
+      "keywords": ["valor", "valores", "preco", "precos", "quanto", "custa", "quadra", "quadras", "areia", "beach", "tennis", "futevolei", "volei", "aluguel"],
+      "answer": "Temos quadras de areia tratada com iluminação LED para Beach Tennis, Futevôlei e Vôlei de Praia, com opções de locação avulsa e planos mensais. Consulte os valores atualizados por horário direto no nosso WhatsApp ou na página de Agendamentos.",
+      "cta": {
+        "label": "Consultar Horários",
+        "href": "pages/agendamentos.html",
+        "external": false
+      }
+    },
+    {
+      "id": "endereco",
+      "label": "Endereço",
+      "quickAction": true,
+      "keywords": ["endereco", "onde", "fica", "localizacao", "local", "chegar", "mapa", "rua", "avenida", "estacionamento"],
+      "answer": "Estamos localizados na Av. dos Campeões, 1000 — Centro, com espaço amplo de restaurante, vestiários completos e quadras de areia. Se precisar da localização exata pelo WhatsApp, clique abaixo.",
+      "cta": null
+    },
+    {
+      "id": "reservas",
+      "label": "Reservas",
+      "quickAction": true,
+      "keywords": ["reserva", "reservas", "reservar", "agendar", "agendamento", "agendamentos", "marcar", "horario", "disponibilidade"],
+      "answer": "Para reservar sua quadra de areia, acesse a página de Agendamentos, escolha a modalidade (Beach Tennis, Futevôlei ou Vôlei), a data e o horário — enviamos sua solicitação pronta para confirmação no WhatsApp.",
+      "cta": {
+        "label": "Agendar Quadra Agora",
+        "href": "pages/agendamentos.html",
+        "external": false
+      }
+    },
+    {
+      "id": "aniversarios-eventos",
+      "label": "Aniversários / Eventos",
+      "quickAction": true,
+      "keywords": ["aniversario", "aniversarios", "evento", "eventos", "festa", "confraternizacao", "torneio", "campeonato", "empresa", "corporativo", "comemorar"],
+      "answer": "Realizamos aniversários, confraternizações, eventos corporativos e torneios de Beach Tennis, Futevôlei e Vôlei de Praia com toda a gastronomia do nosso restaurante! Aniversariante do mês tem condições especiais.",
+      "cta": {
+        "label": "Ver Página de Eventos",
+        "href": "pages/eventos.html",
+        "external": false
+      }
+    },
+    {
+      "id": "cardapio",
+      "label": "Cardápio",
+      "quickAction": true,
+      "keywords": ["cardapio", "menu", "comida", "restaurante", "almoco", "marmita", "porcao", "porcoes", "burger", "hamburguer", "crepe", "chopp", "cerveja", "bebida", "bebidas", "drink", "drinks", "pdf"],
+      "answer": "Nosso restaurante serve almoço (buffet livre e marmitas), porções generosas, burgers artesanais, crepes, chopp gelado e drinks! Você pode baixar o cardápio completo em PDF ou abrir o pedido online.",
+      "cta": {
+        "label": "Baixar Cardápio (PDF)",
+        "href": "assets/cardapio-arena-juvenal.pdf",
+        "external": false,
+        "download": "Cardapio-Arena-Juvenal.pdf"
+      }
+    }
+  ]
+}
