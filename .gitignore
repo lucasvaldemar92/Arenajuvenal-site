@@ -12,6 +12,8 @@ credentials.json
 
 # Documentos e arquivos privados de clientes
 *.pdf
+!assets/cardapio-arena-juvenal.pdf
+!deploy/em-breve/cardapio-arena-juvenal.pdf
 *.doc
 *.docx
 *.xls
