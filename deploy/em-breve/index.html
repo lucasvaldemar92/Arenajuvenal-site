@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Arena Juvenal — Novo Portal em Breve</title>
+    <meta name="description" content="O novo portal oficial da Arena Juvenal está em construção. Enquanto isso, acesse nosso cardápio digital.">
+    <link rel="canonical" href="https://arenajuvenal.com.br/">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;600;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        :root {
+            --primary: #00FF66;
+            --primary-dark: #00cc52;
+            --bg-dark: #0b0d11;
+            --bg-card: #14181f;
+            --text-main: #f0f2f5;
+            --text-muted: #a0aab2;
+            --border: rgba(255, 255, 255, 0.1);
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Outfit', sans-serif;
+            background:
+                radial-gradient(circle at top right, rgba(0, 255, 102, 0.14), transparent 45%),
+                radial-gradient(circle at bottom left, rgba(0, 255, 102, 0.08), transparent 45%),
+                var(--bg-dark);
+            color: var(--text-main);
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: space-between;
+            padding: 2rem 1.25rem;
+            text-align: center;
+        }
+
+        .brand {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.6rem;
+            font-size: 1.4rem;
+            font-weight: 800;
+            letter-spacing: 1px;
+        }
+
+        .brand i,
+        .accent {
+            color: var(--primary);
+        }
+
+        .card {
+            width: 100%;
+            max-width: 620px;
+            background: rgba(20, 24, 31, 0.92);
+            border: 1px solid var(--border);
+            border-radius: 16px;
+            padding: 2.75rem 2rem;
+            box-shadow: 0 20px 50px rgba(0, 0, 0, 0.5);
+        }
+
+        .badge {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+            padding: 0.4rem 0.95rem;
+            border-radius: 999px;
+            font-size: 0.8rem;
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 1.4px;
+            color: var(--primary);
+            background: rgba(0, 255, 102, 0.09);
+            border: 1px solid rgba(0, 255, 102, 0.28);
+            margin-bottom: 1.5rem;
+        }
+
+        h1 {
+            font-size: clamp(2rem, 5vw, 3.1rem);
+            font-weight: 800;
+            line-height: 1.15;
+            text-transform: uppercase;
+            margin-bottom: 1rem;
+        }
+
+        p {
+            color: var(--text-muted);
+            font-size: 1.05rem;
+            line-height: 1.65;
+            max-width: 500px;
+            margin: 0 auto 2rem;
+        }
+
+        .actions {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.85rem;
+            justify-content: center;
+        }
+
+        .btn {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 0.55rem;
+            padding: 0.95rem 1.8rem;
+            border-radius: 8px;
+            font-weight: 600;
+            font-size: 0.95rem;
+            text-decoration: none;
+            text-transform: uppercase;
+            letter-spacing: 0.6px;
+            transition: transform 0.2s ease, background-color 0.2s ease;
+        }
+
+        .btn-primary {
+            background: var(--primary);
+            color: #06100a;
+            box-shadow: 0 4px 16px rgba(0, 255, 102, 0.28);
+        }
+
+        .btn-primary:hover {
+            background: var(--primary-dark);
+            transform: translateY(-2px);
+        }
+
+        footer {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.75rem 1.5rem;
+            align-items: center;
+            justify-content: center;
+            font-size: 0.85rem;
+            color: var(--text-muted);
+        }
+
+        .restricted {
+            color: var(--text-muted);
+            text-decoration: none;
+            opacity: 0.72;
+            display: inline-flex;
+            align-items: center;
+            gap: 0.4rem;
+            transition: color 0.2s ease, opacity 0.2s ease;
+        }
+
+        .restricted:hover {
+            color: var(--primary);
+            opacity: 1;
+        }
+    </style>
+</head>
+
+<body>
+    <header class="brand" aria-label="Arena Juvenal">
+        <i class="fa-solid fa-futbol" aria-hidden="true"></i>
+        <span>ARENA <span class="accent">JUVENAL</span></span>
+    </header>
+
+    <main class="card">
+        <span class="badge">
+            <i class="fa-solid fa-helmet-safety" aria-hidden="true"></i>
+            Site em Construção
+        </span>
+        <h1>Novo Portal <span class="accent">Em Breve</span></h1>
+        <p>
+            Estamos preparando o novo site oficial da Arena Juvenal com agendamentos online, galeria de eventos e novidades para o seu time.
+            Enquanto isso, nosso cardápio digital já está no ar!
+        </p>
+        <div class="actions">
+            <a
+                href="https://cardapio.arenajuvenal.com.br"
+                class="btn btn-primary"
+                target="_blank"
+                rel="noopener noreferrer"
+            >
+                <i class="fa-solid fa-utensils" aria-hidden="true"></i>
+                Acessar Cardápio Digital
+            </a>
+        </div>
+    </main>
+
+    <footer>
+        <span>&copy; 2026 Arena Juvenal. Todos os direitos reservados.</span>
+        <a
+            href="https://sistema.arenajuvenal.com.br"
+            class="restricted"
+            target="_blank"
+            rel="noopener noreferrer"
+        >
+            <i class="fa-solid fa-lock" aria-hidden="true"></i>
+            Área Restrita
+        </a>
+    </footer>
+</body>
+
+</html>

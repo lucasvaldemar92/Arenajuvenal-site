@@ -1,21 +1,51 @@
 # Exemplo de configuração Caddy para a VPS Ubuntu 24.04 (/etc/caddy/Caddyfile)
-# Escolha APENAS UMA das opções abaixo (Opção A: Docker OU Opção B: Estático direto).
+# Escolha o modo adequado abaixo:
+#   - MODO CONSTRUÇÃO (ativo agora): Produção exibe "Em Breve" e QA roda em qa.arenajuvenal.com.br
+#   - MODO PRODUÇÃO FINAL (Opção A Docker ou Opção B Estático): usar quando o portal estiver pronto
 
 # ==============================================================================
-# OPÇÃO A (Recomendada se padronizar tudo em Docker) — Proxy para 127.0.0.1:3002
+# MODO CONSTRUÇÃO — Produção "Em Breve" + QA ao vivo em qa.arenajuvenal.com.br
 # ==============================================================================
 www.arenajuvenal.com.br {
     redir https://arenajuvenal.com.br{uri} permanent
 }
 
 arenajuvenal.com.br {
+    root * /opt/apps/site/deploy/em-breve
     encode gzip zstd
+    header {
+        X-Content-Type-Options "nosniff"
+        X-Frame-Options "SAMEORIGIN"
+        Referrer-Policy "strict-origin-when-cross-origin"
+    }
+    try_files {path} /index.html
+    file_server
+}
+
+qa.arenajuvenal.com.br {
+    encode gzip zstd
+    header {
+        # Impede que buscadores (Google) indexem o ambiente de QA
+        X-Robots-Tag "noindex, nofollow"
+    }
     reverse_proxy 127.0.0.1:3002
 }
 
 # ==============================================================================
-# OPÇÃO B (Consumo quase zero de RAM) — Estático direto pelo Caddy (file_server)
-# Descomente este bloco e comente a Opção A caso prefira servir sem Docker.
+# MODO PRODUÇÃO FINAL — OPÇÃO A (Docker em 127.0.0.1:3002)
+# Quando finalizar os cards e quiser virar para produção, substitua o bloco acima por este:
+# ==============================================================================
+# www.arenajuvenal.com.br {
+#     redir https://arenajuvenal.com.br{uri} permanent
+# }
+#
+# arenajuvenal.com.br {
+#     encode gzip zstd
+#     reverse_proxy 127.0.0.1:3002
+# }
+
+# ==============================================================================
+# MODO PRODUÇÃO FINAL — OPÇÃO B (Estático direto pelo Caddy, consumo mínimo de RAM)
 # ==============================================================================
 # www.arenajuvenal.com.br {
 #     redir https://arenajuvenal.com.br{uri} permanent
