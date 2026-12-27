@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 720" width="600" height="720" role="img" aria-label="Agendamento de Quadras Arena Juvenal Mobile">
+  <defs>
+    <linearGradient id="ambg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#051021"/>
+      <stop offset="60%" stop-color="#0b2447"/>
+      <stop offset="100%" stop-color="#0f3668"/>
+    </linearGradient>
+    <radialGradient id="amglow" cx="50%" cy="22%" r="55%">
+      <stop offset="0%" stop-color="#2589ff" stop-opacity="0.42"/>
+      <stop offset="100%" stop-color="#051021" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="600" height="720" fill="url(#ambg)"/>
+  <rect width="600" height="720" fill="url(#amglow)"/>
+  <g stroke="#4ea3ff" stroke-opacity="0.18" fill="none" stroke-width="2">
+    <rect x="70" y="50" width="460" height="300" rx="12"/>
+    <line x1="300" y1="50" x2="300" y2="350"/>
+    <circle cx="300" cy="200" r="54"/>
+  </g>
+  <rect x="0" y="712" width="600" height="8" fill="#4ea3ff"/>
+</svg>
