@@ -1476,8 +1476,9 @@ h4 {
     }
 
     .banner-controls {
-        right: 2rem;
-        bottom: 1.35rem;
+        left: 11rem;
+        right: auto;
+        bottom: 1.2rem;
     }
 }
 
