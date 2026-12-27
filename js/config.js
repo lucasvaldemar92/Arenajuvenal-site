@@ -11,6 +11,8 @@
         cardapioUrl: 'https://cardapio.arenajuvenal.com.br',
         sistemaUrl: 'https://sistema.arenajuvenal.com.br',
         apiBaseUrl: 'https://sistema.arenajuvenal.com.br/api',
+        chatApiEnabled: false,
+        chatEndpoint: '/chats/public',
         whatsappNumber: '5500900000000',
         whatsappDisplay: '(00) 9 0000-0000',
         address: 'Av. dos Campeões, 1000 — Centro',
