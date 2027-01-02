@@ -1,0 +1,32 @@
+name: ArenaJuvenal Site CD (Auto-Deploy VPS)
+
+on:
+  push:
+    branches:
+      - qa
+      - main
+
+concurrency:
+  group: cd-site-${{ github.ref_name }}
+  cancel-in-progress: false
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Deploy ${{ github.ref_name }} to VPS
+        env:
+          VPS_HOST: ${{ secrets.VPS_HOST }}
+          VPS_USER: ${{ secrets.VPS_USER }}
+          VPS_SSH_KEY: ${{ secrets.VPS_SSH_KEY }}
+          TARGET_BRANCH: ${{ github.ref_name }}
+        run: |
+          if [ -z "$VPS_HOST" ] || [ -z "$VPS_USER" ] || [ -z "$VPS_SSH_KEY" ]; then
+            echo "Erro: configure os secrets VPS_HOST, VPS_USER e VPS_SSH_KEY no repositorio."
+            exit 1
+          fi
+          mkdir -p ~/.ssh
+          printf "%s\n" "$VPS_SSH_KEY" > ~/.ssh/deploy_key
+          chmod 600 ~/.ssh/deploy_key
+          ssh -i ~/.ssh/deploy_key -o StrictHostKeyChecking=accept-new -o BatchMode=yes \
+            "${VPS_USER}@${VPS_HOST}" "/usr/local/bin/deploy-app.sh site ${TARGET_BRANCH}"
